@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+env/
+
+# Dataset (VERY IMPORTANT)
+dataset/
+Ultrasound Fetus Dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.h5
+*.pth
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
