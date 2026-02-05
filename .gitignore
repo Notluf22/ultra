@@ -4,8 +4,7 @@ env/
 
 # Dataset (VERY IMPORTANT)
 dataset/
-Ultrasound Fetus Dataset/
-
+D:\Mini-Project\Ultrasound Fetus Dataset\Ultrasound Fetus Dataset\Data\Data\Datasets
 # Python cache
 __pycache__/
 *.pyc
